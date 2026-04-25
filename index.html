@@ -1,0 +1,137 @@
+Buatkan aplikasi media pembelajaran interaktif berbasis Single Page Application (SPA) dalam satu file tunggal (single-file HTML, CSS, dan JavaScript) tentang materi “Menggambar Grafik Fungsi eksponensial “ untuk kelas XI.
+ Spesifikasi umum:
+ - Gunakan desain profesional, edukatif, ramah anak, namun tetap modern.
+ - Warna dominan biru (navy, biru muda, kuning sebagai pendukung).
+ - Hindari gaya Glassmorphism.
+ - Gunakan tampilan clean UI dengan card, shadow lembut, rounded corner, dan layout rapi.
+ - Semua menu navigasi diletakkan horizontal di bagian atas (top navigation) dan tetap terlihat (sticky header).
+ - Struktur menu:
+ 1. Beranda
+ 2. Materi
+ 3. 4 buah Contoh Soal menggambar grafik
+ 4. 6 buah Latihan soal
+ 5. Refleksi
+ 6. Pengembang
+
+ Fitur utama:
+ Buat SPA tanpa reload halaman. Gunakan section yang berganti secara dinamis menggunakan JavaScript.
+
+ 1. BERANDA
+ Tampilkan:
+ - Progress belajar siswa dalam progress bar (%)
+ - Thumbnail/card 2 buah contoh grafik fungsi eksponensial
+ - Tombol “Mulai Belajar”
+ - Hero section edukatif
+-  warna dominan merah muda
+ - Dashboard kemajuan siswa
+ - Badge pencapaian sederhana
+
+
+ 2. MATERI
+ Buat 5 submateri interaktif:
+  - Tentang bentuk umum fungsi rasional dengan syaratnya
+ - langkah-langkah  membuat grafik fungsi rasional.
+ - terdapat penjelasan sederhana cara menggambar grafik fungsi eksponensial,  unsur-unsurnya dan sifat-sifatnya
+ - tombol audio  dengarkan.
+ - Flashcard interaktif
+ - Tombol Next/Previous antar simbol
+
+ Tambahkan mode eksplorasi:
+  - Gunakan mini simulasi interaktif grafik fungsi
+
+ 3. LATIHAN
+ Buat 3 jenis latihan:
+ A. Benar-Salah
+ 
+
+ B. Mencocokkan
+
+
+ C. Drag and Drop
+
+
+ Ketentuan:
+ - Ada skor otomatis
+ - Feedback benar/salah dengan efek suara
+ - Progress latihan
+ - Tombol ulangi latihan
+ - Jika semua selesai muncul sertifikat mini/pesan apresiasi.
+
+ 4. REFLEKSI
+ Tampilkan:
+ - Pertanyaan sederhana:
+  “Apa yang kamu pelajari hari ini?”
+ - Checklist pemahaman
+ - Emoji refleksi (senang, cukup paham, masih belajar)
+ - Ringkasan hasil belajar siswa
+
+ 5. PENGEMBANG
+ Tampilkan:
+ - ESIS SANTRIANI
+ - GURU GEOGRAFI SMA N 1 BANUHAMPU
+ - MEDIA PEMBELAJARAN GEOGRAFI
+ - Footer kredit
+
+ FITUR TAMBAHAN WAJIB
+ Tambahkan:
+ 1. Tombol Full Screen di pojok kanan atas
+ - Toggle masuk/keluar fullscreen
+
+ 2. Audio
+ - Audio BGM (musik latar lembut, dapat play/pause)
+ - Tombol mute/unmute
+ - Audio efek:
+ - klik tombol
+ - jawaban benar
+ - jawaban salah
+ - drag sukses
+
+ 3. Responsif penuh
+ Jika layar sempit (HP potret):
+ - Layout ditata ulang vertikal
+ - Kontrol berada di bawah area simulasi
+ - Teks diperpendek
+ - Tombol besar untuk sentuhan (minimum 48px)
+ - Menu atas berubah hamburger/collapsible
+ - Card ditumpuk satu kolom
+
+ Jika layar lanskap/tablet/desktop:
+ - Kontrol di samping simulasi
+ - Multi-column layout
+ - Sidebar kecil bila diperlukan
+
+ Gunakan media queries.
+
+ 4. Aksesibilitas
+ - Font besar dan ramah anak
+ - Kontras jelas
+ - Keyboard accessible
+ - ARIA label dasar
+
+ 5. Teknologi
+ Gunakan:
+ - HTML5
+ - CSS3 (tanpa framework eksternal)
+ - Vanilla JavaScript
+ - Semua dalam satu file
+ - Tidak menggunakan library CDN
+ - Tidak menggunakan backend
+
+ Tambahkan placeholder audio dan SVG inline agar tetap single-file.
+
+ Interaksi tambahan:
+ - Progress belajar tersimpan dengan localStorage
+ - Status latihan tersimpan
+ - Tema tetap biru profesional
+
+ Struktur kode:
+ - HTML terorganisasi per section
+ - CSS modular dan rapi
+ - JS dipisah berdasarkan fitur:
+ navigation
+ progress
+ latihan engine
+ audio engine
+ fullscreen
+ responsive behaviors
+
